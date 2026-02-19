@@ -1,0 +1,26 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Kisan Call Centre App",
+			"type": "shell",
+			"command": "powershell",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Run Kisan Call Centre App",
+			"type": "shell",
+			"command": "powershell",
+			"args": [
+				"-File",
+				"run.ps1"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
